@@ -1,14 +1,20 @@
 #include<stdio.h>
-int main(void)
+void s(int n)
+{
+    for(int i=1;i<=n;i++)
+    {
+        printf("ALABU\n");
+    }
+    return;
+}
+int main()
 
 {
-    int i;
-    for(i=0; i<5; i++)
-    {
-        printf("hay baby\n");
-    }
-    printf("%d",i);
+    int n;
+    scanf("%d",&n);
+    s(n);
 
 
 return 0;
 }
+
